@@ -1,0 +1,16 @@
+# never commit secrets, signing material or builds
+*.pfx
+*.p12
+*.snk
+*.key
+*.pem
+*.pvk
+.env*
+secrets.*
+*.msix
+*.exe
+artifacts/
+release/
+dist/
+build/
+Output/
