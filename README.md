@@ -13,13 +13,13 @@
 [![Windows](https://img.shields.io/badge/Windows-10_%7C_11_x64-0078D4?style=flat-square&logo=windows&logoColor=white)](#requirements)
 [![Updates](https://img.shields.io/badge/updates-Microsoft_Store-2EA44F?style=flat-square)](#security)
 
-[![Get it from Microsoft Store](https://img.shields.io/badge/⬇_Get_it_from_Microsoft_Store-3.3.0-0E7C86?style=for-the-badge&logo=windows&logoColor=white)](https://apps.microsoft.com/detail/9NCBGRSZ7VW2)
+[![Get it from Microsoft Store](https://img.shields.io/badge/⬇_Get_it_from_Microsoft_Store-3.5.0-0E7C86?style=for-the-badge&logo=windows&logoColor=white)](https://apps.microsoft.com/detail/9NCBGRSZ7VW2)
 
 [English](#english) · [العربية](#arabic) · [Security](#security)
 
 </div>
 
-![ZLM Clean Pro dashboard](docs/screenshots/dashboard_en_dark.png)
+![ZLM Clean Pro Cleaner with the scan dial](docs/screenshots/cleaner_en_dark.png)
 
 ---
 
@@ -27,7 +27,9 @@
 ## English
 
 ### Overview
-ZLM Clean Pro frees disk space used by caches that Windows and Adobe rebuild by themselves. It never touches your work or your browsers. Smart Scan shows a full preview first, and nothing is deleted until you confirm.
+ZLM Clean Pro frees disk space used by temporary files and caches that Windows and your applications rebuild by themselves. It never touches your work or your browsers. Smart Scan shows a full preview first, and nothing is deleted until you confirm.
+
+Version 3.5.0 (Halo Edition) brings a new design: the scan is a dial beside the cleanup categories, with violet-to-cyan light only for what is live.
 
 This repository holds the public release notes, the changelog and the privacy policy. The app is distributed only through the Microsoft Store.
 
@@ -35,28 +37,31 @@ This repository holds the public release notes, the changelog and the privacy po
 
 | Feature | What it does |
 |---|---|
-| Smart Scan and preview | Lists every category with its file count and size before anything is deleted. |
-| Windows cleanup | Old Temp logs, thumbnail cache, DirectX and NVIDIA shader caches, old error reports and crash dumps. |
+| Smart Scan and preview | Lists every category with its files and size before anything is deleted. |
+| Temp folder | Items unchanged for 24 hours that no program has open or needs after a restart, including installer leftovers. |
+| Windows and app caches | Leftovers of Python (PyInstaller) programs, thumbnail cache, DirectX and NVIDIA, AMD and Intel GPU shader caches, old error reports and crash dumps. |
 | Adobe media cache | The cache shared by Premiere Pro, After Effects, Media Encoder and Audition. |
-| Optional tools | Recycle Bin (item by item; protected items stay) and the Delivery Optimization cache with the official Windows cmdlet. |
-| Browser protection | Data of every browser, WebView2, CEF and embedded Chromium is always protected. There is no switch to turn it off. |
-| Work protection | Projects, autosaves, media, exports, proxies, LUTs, templates, plug-ins, fonts, AI models, licences and settings are never deleted. |
-| Clear results | Files deleted, space freed, and files left in place with the reason for each. |
-| Storage and history | All fixed drives, recoverable space by category, and a local history of results. |
-| Languages and themes | English and Arabic (right-to-left), light, dark or system theme, sharp at any display scaling. |
+| Optional tools | Developer caches (pip, npm, Go, NuGet), Recycle Bin item by item, and Delivery Optimization with the official Windows cmdlet. |
+| Browser protection | Data of every browser, WebView2, CEF and Chromium inside other apps is always protected. There is no switch to turn it off. |
+| Work protection | Projects, autosaves, photos, videos, audio, Downloads, exports, LUTs, plug-ins, fonts, AI models, licences and settings are never deleted. Files a program has open are never deleted, and no program is closed. |
+| Clear results | For every category: what can be freed and why the rest was kept. After cleanup: files deleted, space freed and files left in place, each with its reason. |
+| History | A timeline of your scans and cleanups, stored only on your PC, with the total space freed. |
+| Languages and themes | English and Arabic (right-to-left), light, dark or system theme, sharp at any display scaling. Motion follows the Windows animation setting. |
 
 ### Screenshots
 
 | English | العربية |
 |---|---|
-| ![Dashboard, dark theme, English](docs/screenshots/dashboard_en_dark.png) | ![Dashboard, dark theme, Arabic](docs/screenshots/dashboard_ar_dark.png) |
-| Dashboard, dark theme | لوحة التحكم، المظهر الداكن |
-| ![Dashboard, light theme, English](docs/screenshots/dashboard_en_light.png) | ![Dashboard, light theme, Arabic](docs/screenshots/dashboard_ar_light.png) |
-| Dashboard, light theme | لوحة التحكم، المظهر الفاتح |
-| ![Protection page, English](docs/screenshots/protection_en_dark.png) | ![Protection page, Arabic](docs/screenshots/protection_ar_dark.png) |
-| Protection | الحماية |
-| ![Deletion confirmation, English](docs/screenshots/confirm_en_dark.png) | ![Deletion confirmation, Arabic](docs/screenshots/confirm_ar_dark.png) |
+| ![Cleaner, dark theme, English](docs/screenshots/cleaner_en_dark.png) | ![Cleaner, dark theme, Arabic](docs/screenshots/cleaner_ar_dark.png) |
+| Cleaner, dark theme | التنظيف، المظهر الداكن |
+| ![Cleaner, light theme, English](docs/screenshots/cleaner_en_light.png) | ![Cleaner, light theme, Arabic](docs/screenshots/cleaner_ar_light.png) |
+| Cleaner, light theme | التنظيف، المظهر الفاتح |
+| ![Deletion confirmation, English](docs/screenshots/delete_confirm_en_dark.png) | ![Deletion confirmation, Arabic](docs/screenshots/delete_confirm_ar_dark.png) |
 | Confirmation before deleting | التأكيد قبل الحذف |
+| ![History, English](docs/screenshots/history_en_dark.png) | ![History, Arabic](docs/screenshots/history_ar_dark.png) |
+| History | السجل |
+| ![Settings, Protection, English](docs/screenshots/settings_protection_en_dark.png) | ![Settings, Protection, Arabic](docs/screenshots/settings_protection_ar_dark.png) |
+| Settings > Protection | الإعدادات > الحماية |
 
 ### ⬇️ Install (new users)
 Get ZLM Clean Pro from the [Microsoft Store](https://apps.microsoft.com/detail/9NCBGRSZ7VW2). It is free, with no account and no ads.
@@ -78,7 +83,7 @@ Everything runs on your PC. No account, no internet connection, no ads, no analy
 
 <a id="license"></a>
 ### ⚖️ License and credits
-© ZLM Software. All rights reserved. ZLM Clean Pro is free to use from the Microsoft Store. The Arabic font Tajawal is used under the SIL Open Font License 1.1 (shown in the app under About > Font licences). Not affiliated with Adobe, NVIDIA or Microsoft.
+© ZLM Software. All rights reserved. ZLM Clean Pro is free to use from the Microsoft Store. The Arabic font Tajawal is used under the SIL Open Font License 1.1. Licences, credits and the legal texts are in the app under Settings > Legal. Not affiliated with Adobe, NVIDIA or Microsoft.
 
 ---
 
@@ -87,7 +92,9 @@ Everything runs on your PC. No account, no internet connection, no ads, no analy
 <h2 id="arabic">العربية</h2>
 
 ### نظرة عامة
-يحرّر ZLM Clean Pro المساحة التي تشغلها ملفات الذاكرة المؤقتة التي يعيد Windows وبرامج Adobe إنشاءها تلقائياً، ولا يلمس أعمالك ولا متصفحاتك. يعرض الفحص الذكي معاينة كاملة أولاً، ولا يُحذف شيء قبل تأكيدك.
+يحرّر ZLM Clean Pro المساحة التي تشغلها الملفات المؤقتة وملفات الذاكرة المؤقتة التي يعيد Windows والبرامج إنشاءها تلقائياً، ولا يلمس أعمالك ولا متصفحاتك. يعرض الفحص الذكي معاينة كاملة أولاً، ولا يُحذف شيء قبل تأكيدك.
+
+يأتي الإصدار 3.5.0 (إصدار Halo) بتصميم جديد: يظهر الفحص على شكل قرص بجانب فئات التنظيف، مع ضوء من البنفسجي إلى السماوي لما هو نشط فقط.
 
 يضم هذا المستودع ملاحظات الإصدارات وسجل التغييرات وسياسة الخصوصية. يُوزَّع التطبيق عبر متجر Microsoft فقط.
 
@@ -95,15 +102,16 @@ Everything runs on your PC. No account, no internet connection, no ads, no analy
 
 | الميزة | الوصف |
 |---|---|
-| الفحص الذكي والمعاينة | يعرض كل فئة مع عدد ملفاتها وحجمها قبل أي حذف. |
-| تنظيف Windows | سجلات Temp القديمة وذاكرة الصور المصغرة ومظللات DirectX وNVIDIA وتقارير الأخطاء وتفريغات الأعطال القديمة. |
+| الفحص الذكي والمعاينة | يعرض كل فئة مع ملفاتها وحجمها قبل أي حذف. |
+| مجلد Temp | العناصر التي لم تتغير منذ 24 ساعة ولا يفتحها برنامج ولا يحتاج إليها بعد إعادة التشغيل، ومنها مخلفات المثبّتات. |
+| ذاكرة Windows والبرامج | مخلفات برامج Python (PyInstaller)، وذاكرة الصور المصغرة، ومظللات DirectX وبطاقات NVIDIA وAMD وIntel، وتقارير الأخطاء وتفريغات الأعطال القديمة. |
 | ذاكرة وسائط Adobe | الذاكرة المشتركة بين Premiere Pro وAfter Effects وMedia Encoder وAudition. |
-| أدوات اختيارية | سلة المحذوفات عنصراً عنصراً مع بقاء العناصر المحمية، وذاكرة تحسين التسليم بأداة Windows الرسمية. |
-| حماية المتصفحات | بيانات كل المتصفحات وWebView2 وCEF وChromium المدمج محمية دائماً، دون أي خيار لإيقافها. |
-| حماية الأعمال | لا تُحذف أبداً المشاريع والحفظ التلقائي والوسائط والتصديرات وملفات Proxy والقوالب والإضافات والخطوط ونماذج الذكاء الاصطناعي والتراخيص والإعدادات. |
-| نتائج واضحة | الملفات المحذوفة والمساحة المحررة والملفات التي بقيت في مكانها مع سبب كل منها. |
-| التخزين والسجل | كل الأقراص الثابتة، والمساحة القابلة للتحرير حسب الفئة، وسجل محلي للنتائج. |
-| اللغات والمظهر | العربية من اليمين لليسار والإنجليزية، ومظهر فاتح أو داكن أو حسب النظام، ووضوح مع أي نسبة تكبير. |
+| أدوات اختيارية | ذاكرة أدوات المطورين (pip وnpm وGo وNuGet)، وسلة المحذوفات عنصراً عنصراً، وتحسين التسليم بأداة Windows الرسمية. |
+| حماية المتصفحات | بيانات كل المتصفحات وWebView2 وCEF وChromium داخل البرامج الأخرى محمية دائماً، دون أي خيار لإيقافها. |
+| حماية الأعمال | لا تُحذف أبداً المشاريع والحفظ التلقائي والصور والفيديو والصوت والتنزيلات والتصديرات وLUTs والإضافات والخطوط والنماذج والتراخيص والإعدادات، ولا أي ملف يفتحه برنامج، ولا يُغلق أي برنامج. |
+| نتائج واضحة | لكل فئة: ما يمكن تحريره وسبب إبقاء الباقي. وبعد التنظيف: الملفات المحذوفة والمساحة المحررة والملفات التي بقيت في مكانها مع سبب كل منها. |
+| السجل | خط زمني لعمليات الفحص والتنظيف، محفوظ على جهازك فقط، مع إجمالي المساحة المحررة. |
+| اللغات والمظهر | العربية من اليمين لليسار والإنجليزية، ومظهر فاتح أو داكن أو حسب النظام، ووضوح مع أي نسبة تكبير. وتتبع الحركة إعداد الحركة في Windows. |
 
 ### الصور
 الصور في القسم الإنجليزي أعلاه، بالعربية والإنجليزية وبالمظهرين الفاتح والداكن.
@@ -126,7 +134,7 @@ Everything runs on your PC. No account, no internet connection, no ads, no analy
 كل شيء يعمل على جهازك: بلا حساب ولا اتصال بالإنترنت ولا إعلانات ولا تحليلات ولا تتبع. تبقى الإعدادات والسجل في مجلد التطبيق المحلي. راجع [PRIVACY.md](PRIVACY.md).
 
 ### ⚖️ الترخيص والحقوق
-جميع الحقوق محفوظة لـ ZLM Software. استخدام ZLM Clean Pro مجاني من متجر Microsoft. يُستخدم خط Tajawal العربي بموجب رخصة SIL Open Font License 1.1، ونصها معروض في التطبيق ضمن حول التطبيق > تراخيص الخطوط. التطبيق غير تابع لشركة Adobe أو NVIDIA أو Microsoft.
+جميع الحقوق محفوظة لـ ZLM Software. استخدام ZLM Clean Pro مجاني من متجر Microsoft. يُستخدم خط Tajawal العربي بموجب رخصة SIL Open Font License 1.1، والتراخيص والإشادات والنصوص القانونية معروضة في التطبيق ضمن الإعدادات > المستندات القانونية. التطبيق غير تابع لشركة Adobe أو NVIDIA أو Microsoft.
 
 </div>
 

@@ -1,6 +1,6 @@
 # ZLM Clean Pro — Privacy Policy
 
-Terms version 1.1 · Effective 2026-12-15
+Terms version 1.2 · Effective 2026-12-16
 Copyright © 2026 ZLM Software. All rights reserved.
 
 ## 1. Summary
@@ -12,7 +12,8 @@ ZLM Clean Pro works only on your PC. It does not connect to the internet, has no
 - The records of your Recycle Bin (original path, size and date of each item), to keep protected items in the bin.
 - Which browsers are installed (by the presence of their data folders), only to show that their data is protected. The app never opens, reads the contents of, copies, changes or deletes browser data.
 - The free space of your drives, and the size of the Delivery Optimization cache as reported by Windows.
-- The names of running programs, so that it never deletes the files of an application that is open.
+- The names of running programs, and which programs have a temporary file open or loaded, so that it never deletes the files of an application that is open.
+- The Windows startup and pending-rename entries in the registry (RunOnce, Run and PendingFileRenameOperations), so that it keeps temporary files that Windows or an installer still needs after a restart.
 - Your Windows display language, app theme, high contrast and animation settings, to show the app correctly.
 The app does not open your projects, documents, media, passwords or sign-in data.
 
@@ -44,14 +45,14 @@ The app is a system utility and is not directed at children.
 This policy is written with the UAE Federal Decree-Law No. 45 of 2021 on the Protection of Personal Data in mind. Nothing in this policy limits rights you have under applicable law.
 
 ## 9. Changes
-Any change to this policy gets a new version number and effective date and is shown in About > Legal. A change that affects your rights asks for your agreement again.
+Any change to this policy gets a new version number and effective date and is shown in Settings > Legal. A change that affects your rights asks for your agreement again.
 
 ## 10. Contact
 Use the support contact on the app's Microsoft Store listing: https://apps.microsoft.com/detail/9NCBGRSZ7VW2
 To report a security issue: https://github.com/z3yim/.github/blob/main/SECURITY.md
 Do not send passwords, personal files or crash dumps.
 
-ZLM Clean Pro · Terms version 1.1 · Effective 2026-12-15 · Copyright © 2026 ZLM Software
+ZLM Clean Pro · Terms version 1.2 · Effective 2026-12-16 · Copyright © 2026 ZLM Software
 
 ---
 
@@ -59,7 +60,7 @@ ZLM Clean Pro · Terms version 1.1 · Effective 2026-12-15 · Copyright © 2026 
 
 # ZLM Clean Pro — سياسة الخصوصية
 
-إصدار الشروط 1.1 · تاريخ السريان 2026-12-15
+إصدار الشروط 1.2 · تاريخ السريان 2026-12-16
 Copyright © 2026 ZLM Software. جميع الحقوق محفوظة.
 
 ## 1. الخلاصة
@@ -71,7 +72,8 @@ Copyright © 2026 ZLM Software. جميع الحقوق محفوظة.
 - سجلات سلة المحذوفات (المسار الأصلي لكل عنصر وحجمه وتاريخه)، لإبقاء العناصر المحمية في السلة.
 - المتصفحات المثبتة (من وجود مجلدات بياناتها)، لغرض واحد هو أن يعرض لك أن بياناتها محمية. ولا يفتح التطبيق بيانات المتصفحات أبداً، ولا يقرأ محتواها ولا ينسخها ولا يعدّلها ولا يحذفها.
 - المساحة الحرة في أقراصك، وحجم ذاكرة تحسين التسليم كما يذكره Windows.
-- أسماء البرامج قيد التشغيل، حتى لا يحذف ملفات تطبيق مفتوح.
+- أسماء البرامج قيد التشغيل، والبرامج التي تفتح ملفاً مؤقتاً أو تحمّله، حتى لا يحذف ملفات تطبيق مفتوح.
+- قيود بدء التشغيل وإعادة التسمية المعلّقة في سجل Windows (RunOnce و Run و PendingFileRenameOperations)، حتى يُبقي الملفات المؤقتة التي يحتاج إليها Windows أو برنامج تثبيت بعد إعادة التشغيل.
 - لغة عرض Windows وإعدادات المظهر والتباين العالي والحركة، لعرض التطبيق بشكل صحيح.
 ولا يفتح التطبيق مشاريعك أو مستنداتك أو وسائطك أو كلمات المرور أو بيانات تسجيل الدخول.
 
@@ -88,7 +90,7 @@ https://privacy.microsoft.com/privacystatement
 
 ## 5. ما يحفظه التطبيق على جهازك
 تُحفظ كل الملفات في مجلد البيانات المحلي للتطبيق %LOCALAPPDATA%\ZLM Clean Pro (وفي إصدار متجر Microsoft يحتفظ Windows بهذا المجلد ضمن بيانات حزمة التطبيق نفسها):
-- settings.txt: اختيارك للغة والمظهر، وإصدار هذه الشروط ووقت موافقتك عليها (legal_accepted_version وlegal_accepted_at).
+- settings.txt: اختيارك للغة والمظهر، وإصدار هذه الشروط ووقت موافقتك عليها (legal_accepted_version و legal_accepted_at).
 - history.jsonl: سجل مختصر لما يصل إلى 200 عملية فحص وتنظيف (التاريخ والأعداد والأحجام، دون أسماء ملفات).
 - last_error.txt: بعد حدوث خطأ داخلي فقط، ويضم آخر رسالة خطأ ومسار تنفيذ البرنامج، دون أي محتوى من ملفاتك، ولا يُرسل أبداً.
 وأثناء خطوة المسؤول الاختيارية يُنشئ التطبيق مجلداً مؤقتاً (zlm-elevated-…) في مجلد Temp، ويحذفه عند انتهاء الخطوة.
@@ -105,7 +107,7 @@ https://privacy.microsoft.com/privacystatement
 أُعدّت هذه السياسة مع مراعاة المرسوم بقانون اتحادي رقم 45 لسنة 2021 بشأن حماية البيانات الشخصية في دولة الإمارات. ولا شيء في هذه السياسة يحدّ من الحقوق التي يمنحك إياها القانون المعمول به.
 
 ## 9. التعديلات
-يحمل أي تعديل على هذه السياسة رقم إصدار جديداً وتاريخ سريان جديداً، ويظهر في «حول التطبيق» ضمن «المستندات القانونية». وأي تعديل يمسّ حقوقك يتطلب موافقتك من جديد.
+يحمل أي تعديل على هذه السياسة رقم إصدار جديداً وتاريخ سريان جديداً، ويظهر في «الإعدادات» ضمن «المستندات القانونية». وأي تعديل يمسّ حقوقك يتطلب موافقتك من جديد.
 
 ## 10. التواصل
 استخدم وسيلة الدعم في صفحة التطبيق على متجر Microsoft:
@@ -114,6 +116,6 @@ https://apps.microsoft.com/detail/9NCBGRSZ7VW2
 https://github.com/z3yim/.github/blob/main/SECURITY.md
 لا ترسل كلمات مرور أو ملفات شخصية أو ملفات تفريغ أعطال.
 
-ZLM Clean Pro · إصدار الشروط 1.1 · تاريخ السريان 2026-12-15 · Copyright © 2026 ZLM Software
+ZLM Clean Pro · إصدار الشروط 1.2 · تاريخ السريان 2026-12-16 · Copyright © 2026 ZLM Software
 
 </div>
